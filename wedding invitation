@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding Quest – Tassu & Muskaan 🎮</title>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    canvas {
+      background: #222;
+      display: block;
+      margin: auto;
+    }
+
+    #info {
+      padding: 12px;
+      font-size: 18px;
+      min-height: 120px;
+    }
+
+    .btn {
+      padding: 10px 22px;
+      background: #ff69b4;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="info"></div>
+<canvas id="game" width="800" height="420"></canvas>
+<br>
+<button class="btn" onclick="nextLevel()">Next ▶</button>
+
+<!-- Background Music -->
+<audio id="bgMusic" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6d59f7f8b7.mp3?filename=romantic-piano-1433.mp3" autoplay loop></audio>
+
+<script>
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+
+ctx.font = "20px Arial";
+
+let level = 1;
+
+// Stick figure positions
+let tassuX = 160;
+let muskaanX = 560;
+let direction = 1;
+
+// Decoration states
+let haldiDecor = false;
+let weddingDecor = false;
+let receptionDecor = false;
+
+// Background music element
+const bgMu
